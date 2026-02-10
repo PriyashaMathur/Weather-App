@@ -1,0 +1,37 @@
+*{
+  background-color: black;
+}
+.heading{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 60px;
+  color: white;
+}
+.input{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.input input{
+  width: 300px;
+  height: 35px;
+  text-align:left;
+  border-radius: 10px;
+  font-size: 18px;
+  padding-left:10px ;
+  border-color: white;
+  color: white;
+}
+.input button{
+  height: 40px;
+  width: 70px;
+  border-radius: 10px;
+  font-size: 16px;
+  color: white;
+  border-color: white;
+}
+.input button:active{
+  transform:scale(0.95) ;
+}

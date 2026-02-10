@@ -1,0 +1,45 @@
+*{
+  color: white;
+}
+.parent{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:space-between;
+  margin: 60px;
+  width: 450px;
+  height: 400px;
+  margin-left: 600px;
+  border-radius:40px ;
+  border: 2px solid white;
+  padding: 5px;
+}
+.middle{
+  color: white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  margin: 4px;
+  padding: 5px;
+  height: 250px;
+}
+.middle img{
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+}
+.midData{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 30px;
+  margin-right: 50px;
+}
+.bottom{
+  font-size: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 35px;
+}
